@@ -1,0 +1,7 @@
+A = int(input("A = "))
+B = int(input("B = "))
+
+if A % 2 != 0 or B % 2 != 0:
+    print("Toq son bor")
+else:
+    print("Toq son yo")
